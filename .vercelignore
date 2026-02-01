@@ -1,0 +1,25 @@
+# Ignorar archivos para Vercel
+
+node*modules/
+.env
+.env.local
+.git
+.vscode
+.idea
+*.log
+.DS*Store
+coverage/
+dist/
+build/
+tmp/
+*.tmp
+_.temp
+test/
+tests/
+**tests**/
+_.test.js
+\*.spec.js
+backups/
+database/
+logs/
+uploads/

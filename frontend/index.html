@@ -1,0 +1,565 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PixelKeys - Tienda de Llaves Digitales</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Roboto+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/x-icon" href="assets/favicon.ico">
+</head>
+<body>
+    <!-- Header / Navigation -->
+    <header class="header">
+        <div class="container">
+            <nav class="navbar">
+                <div class="logo">
+                    <a href="index.html">
+                        <i class="fas fa-key"></i>
+                        <span class="logo-text">Pixel<span class="logo-highlight">Keys</span></span>
+                    </a>
+                </div>
+                
+                <div class="nav-links" id="navLinks">
+                    <a href="index.html" class="nav-link active"><i class="fas fa-home"></i> Inicio</a>
+                    <a href="#games" class="nav-link"><i class="fas fa-gamepad"></i> Juegos</a>
+                    <a href="#categories" class="nav-link"><i class="fas fa-layer-group"></i> Categorías</a>
+                    <a href="#about" class="nav-link"><i class="fas fa-info-circle"></i> Sobre Nosotros</a>
+                    <a href="#contact" class="nav-link"><i class="fas fa-envelope"></i> Contacto</a>
+                </div>
+                
+                <div class="nav-actions">
+                    <div class="search-container">
+                        <input type="text" id="searchInput" placeholder="Buscar juegos...">
+                        <button id="searchBtn"><i class="fas fa-search"></i></button>
+                    </div>
+                    
+                    <div class="user-actions">
+                        <a href="login.html" class="btn btn-outline" id="loginBtn">
+                            <i class="fas fa-sign-in-alt"></i> Iniciar Sesión
+                        </a>
+                        <a href="#" class="btn btn-primary" id="registerBtn">
+                            <i class="fas fa-user-plus"></i> Registrarse
+                        </a>
+                    </div>
+                    
+                    <div class="cart-icon">
+                        <a href="#" id="cartBtn">
+                            <i class="fas fa-shopping-cart"></i>
+                            <span class="cart-count" id="cartCount">0</span>
+                        </a>
+                    </div>
+                    
+                    <button class="menu-toggle" id="menuToggle">
+                        <i class="fas fa-bars"></i>
+                    </button>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">Llaves Digitales para tus <span class="highlight">Videojuegos Favoritos</span></h1>
+                <p class="hero-subtitle">Compra de forma segura, recibe al instante y comienza a jugar. La mejor selección de juegos para PC y consolas.</p>
+                
+                <div class="hero-actions">
+                    <a href="#games" class="btn btn-primary btn-lg">
+                        <i class="fas fa-shopping-bag"></i> Ver Catálogo
+                    </a>
+                    <a href="#how-it-works" class="btn btn-outline btn-lg">
+                        <i class="fas fa-play-circle"></i> ¿Cómo Funciona?
+                    </a>
+                </div>
+                
+                <div class="hero-stats">
+                    <div class="stat">
+                        <i class="fas fa-gamepad"></i>
+                        <div>
+                            <h3 id="totalGames">150+</h3>
+                            <p>Juegos Disponibles</p>
+                        </div>
+                    </div>
+                    <div class="stat">
+                        <i class="fas fa-users"></i>
+                        <div>
+                            <h3 id="totalUsers">5,000+</h3>
+                            <p>Clientes Satisfechos</p>
+                        </div>
+                    </div>
+                    <div class="stat">
+                        <i class="fas fa-bolt"></i>
+                        <div>
+                            <h3 id="instantDelivery">Instantáneo</h3>
+                            <p>Entrega de Llaves</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="hero-image">
+                <div class="game-card featured">
+                    <div class="game-badge">🔥 Popular</div>
+                    <img src="https://images.igdb.com/igdb/image/upload/t_cover_big/co4jni.jpg" alt="Elden Ring">
+                    <div class="game-info">
+                        <h4>Elden Ring</h4>
+                        <p class="game-price">$59.99</p>
+                        <button class="btn btn-small btn-primary"><i class="fas fa-shopping-cart"></i> Comprar</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section class="section how-it-works" id="how-it-works">
+        <div class="container">
+            <h2 class="section-title">¿Cómo funciona <span class="highlight">PixelKeys</span>?</h2>
+            <p class="section-subtitle">Compra tus juegos favoritos en 3 simples pasos</p>
+            
+            <div class="steps">
+                <div class="step">
+                    <div class="step-icon">
+                        <i class="fas fa-search"></i>
+                        <div class="step-number">1</div>
+                    </div>
+                    <h3>Elige tu Juego</h3>
+                    <p>Explora nuestro catálogo y selecciona el juego que deseas comprar.</p>
+                </div>
+                
+                <div class="step">
+                    <div class="step-icon">
+                        <i class="fas fa-shopping-cart"></i>
+                        <div class="step-number">2</div>
+                    </div>
+                    <h3>Realiza el Pago</h3>
+                    <p>Paga de forma segura con múltiples métodos de pago disponibles.</p>
+                </div>
+                
+                <div class="step">
+                    <div class="step-icon">
+                        <i class="fas fa-key"></i>
+                        <div class="step-number">3</div>
+                    </div>
+                    <h3>Recibe tu Llave</h3>
+                    <p>Recibe tu llave digital al instante y comienza a jugar.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Games Section -->
+    <section class="section games-section" id="games">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Nuestros <span class="highlight">Juegos</span> Destacados</h2>
+                <p class="section-subtitle">Las mejores ofertas y los títulos más populares</p>
+                
+                <div class="section-actions">
+                    <div class="filter-buttons">
+                        <button class="filter-btn active" data-filter="all">Todos</button>
+                        <button class="filter-btn" data-filter="rpg">RPG</button>
+                        <button class="filter-btn" data-filter="action">Acción</button>
+                        <button class="filter-btn" data-filter="fps">FPS</button>
+                        <button class="filter-btn" data-filter="adventure">Aventura</button>
+                    </div>
+                    
+                    <div class="sort-dropdown">
+                        <select id="sortSelect">
+                            <option value="newest">Más Recientes</option>
+                            <option value="price-low">Precio: Bajo a Alto</option>
+                            <option value="price-high">Precio: Alto a Bajo</option>
+                            <option value="popular">Más Populares</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="games-grid" id="gamesGrid">
+                <!-- Los juegos se cargarán aquí dinámicamente -->
+                <div class="loading-spinner">
+                    <i class="fas fa-spinner fa-spin"></i>
+                    <p>Cargando juegos...</p>
+                </div>
+            </div>
+            
+            <div class="section-footer">
+                <button class="btn btn-outline" id="loadMoreBtn">
+                    <i class="fas fa-plus"></i> Cargar Más Juegos
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories Section -->
+    <section class="section categories-section" id="categories">
+        <div class="container">
+            <h2 class="section-title">Explora por <span class="highlight">Categoría</span></h2>
+            <p class="section-subtitle">Encuentra tu tipo de juego favorito</p>
+            
+            <div class="categories-grid">
+                <div class="category-card" data-category="rpg">
+                    <div class="category-icon">
+                        <i class="fas fa-dragon"></i>
+                    </div>
+                    <h3>RPG</h3>
+                    <p>Juegos de rol y aventuras épicas</p>
+                </div>
+                
+                <div class="category-card" data-category="action">
+                    <div class="category-icon">
+                        <i class="fas fa-fist-raised"></i>
+                    </div>
+                    <h3>Acción</h3>
+                    <p>Aventuras llenas de acción y emoción</p>
+                </div>
+                
+                <div class="category-card" data-category="fps">
+                    <div class="category-icon">
+                        <i class="fas fa-crosshairs"></i>
+                    </div>
+                    <h3>FPS</h3>
+                    <p>Disparos en primera persona</p>
+                </div>
+                
+                <div class="category-card" data-category="adventure">
+                    <div class="category-icon">
+                        <i class="fas fa-mountain"></i>
+                    </div>
+                    <h3>Aventura</h3>
+                    <p>Explora mundos fantásticos</p>
+                </div>
+                
+                <div class="category-card" data-category="sports">
+                    <div class="category-icon">
+                        <i class="fas fa-futbol"></i>
+                    </div>
+                    <h3>Deportes</h3>
+                    <p>Simuladores deportivos</p>
+                </div>
+                
+                <div class="category-card" data-category="strategy">
+                    <div class="category-icon">
+                        <i class="fas fa-chess"></i>
+                    </div>
+                    <h3>Estrategia</h3>
+                    <p>Planifica y conquista</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section about-section" id="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2 class="section-title">Sobre <span class="highlight">PixelKeys</span></h2>
+                    <p>PixelKeys es tu tienda de confianza para llaves digitales de videojuegos. Nos especializamos en ofrecer una experiencia de compra segura, rápida y conveniente para gamers de todo el mundo.</p>
+                    
+                    <div class="features">
+                        <div class="feature">
+                            <i class="fas fa-shield-alt"></i>
+                            <div>
+                                <h4>Compra 100% Segura</h4>
+                                <p>Todas las transacciones están protegidas y encriptadas.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="feature">
+                            <i class="fas fa-bolt"></i>
+                            <div>
+                                <h4>Entrega Instantánea</h4>
+                                <p>Recibe tu llave digital en segundos después del pago.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="feature">
+                            <i class="fas fa-headset"></i>
+                            <div>
+                                <h4>Soporte 24/7</h4>
+                                <p>Nuestro equipo de soporte está siempre disponible para ayudarte.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Gaming Setup">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section contact-section" id="contact">
+        <div class="container">
+            <h2 class="section-title">Contácta<span class="highlight">nos</span></h2>
+            <p class="section-subtitle">¿Tienes preguntas? Estamos aquí para ayudarte</p>
+            
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <p>soporte@pixelkeys.com</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4>Teléfono</h4>
+                            <p>+1 (555) 123-4567</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <h4>Horario de Atención</h4>
+                            <p>24/7 - 365 días al año</p>
+                        </div>
+                    </div>
+                    
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-facebook"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-discord"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                
+                <div class="contact-form">
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <input type="text" placeholder="Nombre" id="contactName" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <input type="email" placeholder="Email" id="contactEmail" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <textarea placeholder="Mensaje" id="contactMessage" rows="4" required></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary">
+                            <i class="fas fa-paper-plane"></i> Enviar Mensaje
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="logo">
+                        <i class="fas fa-key"></i>
+                        <span class="logo-text">Pixel<span class="logo-highlight">Keys</span></span>
+                    </div>
+                    <p>Tu tienda de confianza para llaves digitales de videojuegos.</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Enlaces Rápidos</h4>
+                    <ul>
+                        <li><a href="index.html">Inicio</a></li>
+                        <li><a href="#games">Juegos</a></li>
+                        <li><a href="#categories">Categorías</a></li>
+                        <li><a href="login.html">Mi Cuenta</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Legal</h4>
+                    <ul>
+                        <li><a href="#">Términos de Servicio</a></li>
+                        <li><a href="#">Política de Privacidad</a></li>
+                        <li><a href="#">Política de Reembolsos</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Métodos de Pago</h4>
+                    <div class="payment-methods">
+                        <i class="fab fa-cc-visa"></i>
+                        <i class="fab fa-cc-mastercard"></i>
+                        <i class="fab fa-cc-paypal"></i>
+                        <i class="fab fa-bitcoin"></i>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 PixelKeys. Todos los derechos reservados.</p>
+                <p>Desarrollado con <i class="fas fa-heart"></i> para la comunidad gamer</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Cart Modal -->
+    <div class="modal" id="cartModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3><i class="fas fa-shopping-cart"></i> Mi Carrito</h3>
+                <button class="modal-close" id="closeCartModal">&times;</button>
+            </div>
+            <div class="modal-body">
+                <div class="cart-items" id="cartItems">
+                    <!-- Los items del carrito se cargarán aquí -->
+                    <div class="empty-cart">
+                        <i class="fas fa-shopping-cart"></i>
+                        <p>Tu carrito está vacío</p>
+                        <a href="#games" class="btn btn-outline">Ver Juegos</a>
+                    </div>
+                </div>
+                
+                <div class="cart-summary" id="cartSummary">
+                    <div class="summary-row">
+                        <span>Subtotal:</span>
+                        <span id="cartSubtotal">$0.00</span>
+                    </div>
+                    <div class="summary-row">
+                        <span>IVA (16%):</span>
+                        <span id="cartTax">$0.00</span>
+                    </div>
+                    <div class="summary-row total">
+                        <span>Total:</span>
+                        <span id="cartTotal">$0.00</span>
+                    </div>
+                    
+                    <button class="btn btn-primary btn-block" id="checkoutBtn">
+                        <i class="fas fa-lock"></i> Proceder al Pago
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Login Modal -->
+    <div class="modal" id="loginModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3><i class="fas fa-sign-in-alt"></i> Iniciar Sesión</h3>
+                <button class="modal-close" id="closeLoginModal">&times;</button>
+            </div>
+            <div class="modal-body">
+                <form id="loginForm">
+                    <div class="form-group">
+                        <label for="modalEmail">Email</label>
+                        <input type="email" id="modalEmail" placeholder="tu@email.com" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="modalPassword">Contraseña</label>
+                        <input type="password" id="modalPassword" placeholder="Tu contraseña" required>
+                    </div>
+                    
+                    <div class="form-options">
+                        <label class="checkbox">
+                            <input type="checkbox" id="rememberMe">
+                            <span>Recordar sesión</span>
+                        </label>
+                        <a href="#" id="forgotPassword">¿Olvidaste tu contraseña?</a>
+                    </div>
+                    
+                    <button type="submit" class="btn btn-primary btn-block">
+                        <i class="fas fa-sign-in-alt"></i> Iniciar Sesión
+                    </button>
+                    
+                    <div class="form-divider">
+                        <span>¿No tienes cuenta?</span>
+                    </div>
+                    
+                    <button type="button" class="btn btn-outline btn-block" id="openRegisterModal">
+                        <i class="fas fa-user-plus"></i> Crear Cuenta
+                    </button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Register Modal -->
+    <div class="modal" id="registerModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3><i class="fas fa-user-plus"></i> Crear Cuenta</h3>
+                <button class="modal-close" id="closeRegisterModal">&times;</button>
+            </div>
+            <div class="modal-body">
+                <form id="registerForm">
+                    <div class="form-group">
+                        <label for="registerName">Nombre Completo</label>
+                        <input type="text" id="registerName" placeholder="Tu nombre" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="registerEmail">Email</label>
+                        <input type="email" id="registerEmail" placeholder="tu@email.com" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="registerPassword">Contraseña</label>
+                        <input type="password" id="registerPassword" placeholder="Mínimo 6 caracteres" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="registerConfirmPassword">Confirmar Contraseña</label>
+                        <input type="password" id="registerConfirmPassword" placeholder="Repite tu contraseña" required>
+                    </div>
+                    
+                    <div class="form-options">
+                        <label class="checkbox">
+                            <input type="checkbox" id="acceptTerms" required>
+                            <span>Acepto los <a href="#">Términos y Condiciones</a></span>
+                        </label>
+                    </div>
+                    
+                    <button type="submit" class="btn btn-primary btn-block">
+                        <i class="fas fa-user-plus"></i> Crear Cuenta
+                    </button>
+                    
+                    <div class="form-divider">
+                        <span>¿Ya tienes cuenta?</span>
+                    </div>
+                    
+                    <button type="button" class="btn btn-outline btn-block" id="openLoginModalFromRegister">
+                        <i class="fas fa-sign-in-alt"></i> Iniciar Sesión
+                    </button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="js/app.js"></script>
+    <script src="js/auth.js"></script>
+    <script src="js/cart.js"></script>
+    
+    <script>
+        // Inicializar la aplicación cuando el DOM esté listo
+        document.addEventListener('DOMContentLoaded', function() {
+            // Verificar si hay un usuario logueado
+            const token = localStorage.getItem('token');
+            const user = localStorage.getItem('user');
+            
+            if (token && user) {
+                updateUserUI(JSON.parse(user));
+            }
+            
+            // Cargar juegos
+            loadGames();
+        });
+    </script>
+</body>
+</html>

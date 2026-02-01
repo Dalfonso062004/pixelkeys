@@ -1,0 +1,27 @@
+{
+  "name": "pixelkeys-fullstack",
+  "version": "1.0.0",
+  "description": "Tienda de llaves digitales PixelKeys - Full Stack",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "start": "cd backend && node server.js",
+    "dev": "cd backend && nodemon server.js",
+    "build": "echo 'Build successful'",
+    "deploy": "vercel --prod",
+    "test": "cd backend && node test-all-models-fixed.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "mysql2": "^3.6.0",
+    "dotenv": "^16.3.1",
+    "cors": "^2.8.5",
+    "bcryptjs": "^2.4.3",
+    "jsonwebtoken": "^9.0.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1",
+    "vercel": "^32.0.0"
+  }
+}
